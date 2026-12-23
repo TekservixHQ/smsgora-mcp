@@ -1,0 +1,49 @@
+{
+  "name": "smsgora-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.TekservixHQ/smsgora-mcp",
+  "description": "SMS Gora SMS Gateway: MCP server by Tekservix. Send and read SMS from Claude, Cursor, VS Code and other MCP apps through your own Android phone.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "smsgora-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "core.js",
+    "tools.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sms",
+    "sms-gateway",
+    "sms-api-gateway",
+    "sms-api",
+    "send-sms",
+    "bulk-sms",
+    "android-sms-gateway",
+    "smsgora",
+    "tekservix"
+  ],
+  "homepage": "https://tekservix.com/smsgora/",
+  "bugs": {
+    "url": "https://github.com/TekservixHQ/smsgora-mcp/issues",
+    "email": "support@tekservix.com"
+  },
+  "author": "Tekservix (https://tekservix.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TekservixHQ/smsgora-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  }
+}
